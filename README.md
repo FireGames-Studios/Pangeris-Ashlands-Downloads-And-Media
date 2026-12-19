@@ -14,7 +14,7 @@ The game is under development. Features, requirements, screenshots, and release 
 
 ## ⬇️ Official Game Downloads
 
-**[View Official Releases](../../releases)**
+**[View Official Releases](https://github.com/FireGamesStudios/Pangeris-Ashlands-Downloads-And-Media/releases)**
 
 When a public build is available, download it only from the Assets section of an official FIREGAMES STUDIOS release.
 
